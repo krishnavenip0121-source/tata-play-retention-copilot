@@ -510,3 +510,4 @@ All 146 readable tickets in `data/raw/tickets.csv` (excluding the 4 unreadable `
 5. **Thin RAG Rejection Margin (0.030):** Only 0.030 cosine similarity separates the lowest answerable question (0.334) from the highest out-of-scope question (0.304), so adding a reranker is recommended before customer-facing use.
 
 
+
