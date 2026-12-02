@@ -96,8 +96,7 @@ subscriber_id recharge_id recharge_date  amount_inr  running_total
 
 All four SQL queries are saved in sql/queries.sql.
 
-Part B
-
+# Part B
 Part B â€“ Task 1: Problem Framing
 1. Problem Framing Questions
 
@@ -290,8 +289,7 @@ No imputer, scaler, encoder, or threshold search ever saw any test rows. The thr
 3. Test set (480 rows): Evaluated once at the end of Task 6 for final metrics and prediction export.
 
 
-Part C
-
+# Part C
 Part C â€“ Task 1: Cluster with K-Means
 
 The three subscriber features `tenure_months`, `hours_watched_per_week`, and `monthly_recharge_inr` (2,400 rows) were standardized with `StandardScaler` and clustered with `KMeans(n_clusters=K, n_init=10, random_state=42)` for `K` from 2 to 8.
@@ -510,4 +508,5 @@ All 146 readable tickets in `data/raw/tickets.csv` (excluding the 4 unreadable `
 3. **Offline Deterministic Mock LLM:** All language-model classifications, extractions, and retention briefs used mock_llm.py rather than a live hosted LLM, so robustness against noisy real-world phrasing requires live validation.
 4. **Retrospective Test-Set Priority List:** The 15-subscriber priority list in Part C was built from held-out test subscribers whose April 2026 outcomes were already known; live deployment must score active unlabelled subscribers ahead of renewal.
 5. **Thin RAG Rejection Margin (0.030):** Only 0.030 cosine similarity separates the lowest answerable question (0.334) from the highest out-of-scope question (0.304), so adding a reranker is recommended before customer-facing use.
+
 
